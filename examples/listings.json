@@ -1,0 +1,76 @@
+{
+  "_note": "EXAMPLE DATA ONLY. Products, retailers, UPCs and prices are fictional and do not reflect real market data.",
+  "as_of": "2026-12-01",
+  "items": [
+    {
+      "listing": {
+        "title": "Brightline AirPulse 2 Wireless Earbuds, Black",
+        "retailer": "ExampleMart",
+        "price": 24.99,
+        "url": "https://example.com/examplemart/airpulse-2-black"
+      },
+      "comps": [
+        {"channel": "amazon", "title": "Brightline AirPulse 2 Wireless Earbuds - Black", "sold_price": 59.99, "sold_date": "2026-11-25", "fees": 14.10, "monthly_sold": 140},
+        {"channel": "amazon", "title": "Brightline AirPulse 2 Wireless Earbuds Black", "sold_price": 57.50, "sold_date": "2026-11-18", "fees": 13.70},
+        {"channel": "amazon", "title": "Brightline AirPulse 2 Wireless Earbuds, Black", "sold_price": 61.00, "sold_date": "2026-11-28", "fees": 14.30},
+        {"channel": "amazon", "title": "Brightline AirPulse 2 Wireless Earbuds Black (single outlier sale)", "sold_price": 89.99, "sold_date": "2026-11-02", "fees": 18.50},
+        {"channel": "amazon", "title": "Brightline AirPulse 1 Wireless Earbuds, Black", "sold_price": 34.99, "sold_date": "2026-11-27", "fees": 9.80, "monthly_sold": 300},
+        {"channel": "ebay", "title": "Brightline AirPulse 2 Wireless Earbuds Black NEW", "sold_price": 49.00, "sold_date": "2026-11-27", "fees": 6.45},
+        {"channel": "ebay", "title": "NEW Brightline AirPulse 2 Earbuds Wireless Black", "sold_price": 52.00, "sold_date": "2026-11-20", "fees": 6.85}
+      ]
+    },
+    {
+      "listing": {
+        "title": "Copperleaf 6-Quart Ceramic Dutch Oven, Sage",
+        "retailer": "Northside Outlet",
+        "price": 39.99,
+        "url": "https://example.com/northside/copperleaf-6qt-sage",
+        "upc": "000000000017"
+      },
+      "comps": [
+        {"channel": "ebay", "title": "Copperleaf Ceramic Dutch Oven 6 Qt Sage Green", "sold_price": 79.00, "sold_date": "2026-10-04", "fees": 10.40, "upc": "000000000017"},
+        {"channel": "ebay", "title": "Copperleaf 6-Quart Ceramic Dutch Oven Sage", "sold_price": 74.50, "sold_date": "2026-09-20", "fees": 9.85}
+      ]
+    },
+    {
+      "listing": {
+        "title": "Lumio Smart LED Desk Lamp L300, White",
+        "retailer": "ExampleMart",
+        "price": 22.00,
+        "url": "https://example.com/examplemart/lumio-l300-white"
+      },
+      "comps": [
+        {"channel": "amazon", "title": "Lumio L300 Smart LED Desk Lamp White", "sold_price": 34.99, "sold_date": "2026-11-29", "fees": 9.20, "monthly_sold": 60},
+        {"channel": "amazon", "title": "Lumio Smart LED Desk Lamp L300 - White", "sold_price": 33.50, "sold_date": "2026-11-21", "fees": 9.00},
+        {"channel": "amazon", "title": "Lumio Smart LED Desk Lamp L300, White", "sold_price": 35.99, "sold_date": "2026-11-10", "fees": 9.40}
+      ]
+    },
+    {
+      "listing": {
+        "title": "Trailhead 40L Hiking Backpack, Slate",
+        "retailer": "Northside Outlet",
+        "price": 44.99,
+        "url": "https://example.com/northside/trailhead-40l-slate"
+      },
+      "comps": [
+        {"channel": "amazon", "title": "Trailhead 40L Hiking Backpack Slate", "sold_price": 54.99, "sold_date": "2026-11-26", "fees": 13.25, "monthly_sold": 35},
+        {"channel": "amazon", "title": "Trailhead Hiking Backpack 40L, Slate", "sold_price": 52.00, "sold_date": "2026-11-15", "fees": 12.80},
+        {"channel": "ebay", "title": "Trailhead 40L Hiking Backpack Slate Grey", "sold_price": 48.00, "sold_date": "2026-11-22", "fees": 6.30},
+        {"channel": "ebay", "title": "Trailhead 40L Backpack Hiking - Slate", "sold_price": 50.00, "sold_date": "2026-11-12", "fees": 6.55}
+      ]
+    },
+    {
+      "listing": {
+        "title": "Vantage 128GB microSD Card V30",
+        "retailer": "ExampleMart",
+        "price": 9.99,
+        "url": "https://example.com/examplemart/vantage-128gb",
+        "upc": "000000000024"
+      },
+      "comps": [
+        {"channel": "amazon", "title": "Vantage 64GB microSD Card V30", "sold_price": 12.99, "sold_date": "2026-11-28", "fees": 4.10, "monthly_sold": 500, "upc": "000000000031"},
+        {"channel": "ebay", "title": "Vantage 256GB microSD Card V30", "sold_price": 29.99, "sold_date": "2026-11-24", "fees": 3.95}
+      ]
+    }
+  ]
+}

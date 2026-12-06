@@ -1,0 +1,10 @@
+{
+  "buy_margin": 0.15,
+  "watch_margin": 0.08,
+  "recent_days": 30,
+  "min_recent_sales": 3,
+  "comp_max_age_days": 60,
+  "shipping": {"amazon": 2.00, "ebay": 7.50},
+  "default_shipping": 6.00,
+  "match_threshold": 0.7
+}
